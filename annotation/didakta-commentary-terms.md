@@ -1,6 +1,6 @@
 # Commentary terms and Didakta tags
 
-19th-century commentaries (Holden, Gorham, Bigg, Goodwin & White, Breitenbach, Hertlein–Nitsche, Rehdantz–Carnuth, Krüger) name constructions in their own words, in English, German or Latin. This table maps those words to Didakta tags.
+19th-century commentaries (Holden, Gorham, Bigg, Goodwin, Goodwin & White, Hertlein–Nitsche, Rehdantz–Carnuth, Krüger) name constructions in their own words, in English, German or Latin. This table maps those words to Didakta tags.
 
 How to read it:
 - When a note uses a term that maps to **one** tag, that is strong evidence for that tag.

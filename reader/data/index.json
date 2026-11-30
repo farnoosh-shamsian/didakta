@@ -328,7 +328,7 @@
      "n": 1,
      "words": 14021,
      "annotated": 8083,
-     "kb": 3007
+     "kb": 3006
     },
     {
      "n": 2,
@@ -346,7 +346,7 @@
      "n": 4,
      "words": 10159,
      "annotated": 5809,
-     "kb": 2137
+     "kb": 2136
     },
     {
      "n": 5,
@@ -445,7 +445,6 @@
   "en-bigg-1886-books4-5": "Bigg (1886), Cyropaedia IV–V",
   "en-gorham-1856": "Gorham (1856), Cyropaedia",
   "en-macmillan-1879-books7-8": "Macmillan (1879), Cyropaedia VII–VIII",
-  "de-breitenbach-1871-heft1": "Breitenbach (1871), Cyropaedia",
   "de-breitenbach-1859-vol1": "Breitenbach (1859), Cyropaedia, vol. 1",
   "de-breitenbach-1859-vol2": "Breitenbach (1859), Cyropaedia, vol. 2",
   "de-hertlein-nitsche-1886": "Hertlein & Nitsche (1886), Cyropaedia",

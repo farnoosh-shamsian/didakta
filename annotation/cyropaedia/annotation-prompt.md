@@ -21,7 +21,7 @@ Everything you need is in `annotation/cyropaedia/` and `annotation/reference/`.
   - the Perseus Greek and Miller's Loeb English of its sections;
   - short LSJ entries;
   - commentary notes that quote the sentence, with source and page.
-- **Commentaries:** `annotation/cyropaedia/commentary-*.tesseract.txt`, the OCR text of Holden (the main one), Breitenbach, Bigg, Gorham and MacMillan, page-marked `=== page N ===`. `commentary-notes.jsonl` lists every note linked to a sentence.
+- **Commentaries:** `annotation/cyropaedia/commentary-*.tesseract.txt`, the OCR text of Holden (the main one; Shuckburgh's Book I is based on his notes), Bigg, Gorham and Goodwin (the `macmillan` file), page-marked `=== page N ===`. `commentary-notes.jsonl` lists every note linked to a sentence.
 - **Translations:** `annotation/cyropaedia/translation-*` (Miller, Dakyns, two French), and `greek-english-miller-sections.jsonl` (Greek and Miller paired by section).
 - **Treebanks:** `annotation/cyropaedia/treebank-*.xml` (Gorman's hand trees, GLAUx).
 - **Grammars and dictionaries:** `annotation/reference/` holds Smyth, Goodwin's _Moods and Tenses_, Gildersleeve and Middle Liddell.

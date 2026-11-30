@@ -62,7 +62,7 @@ Annotated by a language model working from a fixed prompt. Each work's folder ho
 
 Commentaries:
 
-- **Cyropaedia:** the OCR text of nine 19th-century school commentaries (`commentary-*.tesseract.txt`, page-marked `=== page N ===`). Holden is the main one, and the others are Breitenbach, Bigg, Gorham and MacMillan. `commentary-notes.jsonl` lists each note that quotes a sentence, with its source and page.
+- **Cyropaedia:** the OCR text of eight 19th- and early 20th-century school commentaries (`commentary-*.tesseract.txt`, page-marked `=== page N ===`). Holden is the main one, and the others are Shuckburgh (Book I, based on Holden), Bigg, Gorham and Goodwin (the `macmillan` file). `commentary-notes.jsonl` lists each note that quotes a sentence, with its source and page.
 - **Anabasis:** Geoffrey Steadman's born-digital commentaries on Books 1, 3 and 4 (`commentary-en-steadman-*.pdf`). No commentary notes are linked to sentences yet.
 
 ## In `reference/`
